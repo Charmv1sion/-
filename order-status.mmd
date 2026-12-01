@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> 待支付10 : CREATE 建单
+    待支付10 --> 待发货20 : PAY 支付验签通过
+    待支付10 --> 已关闭50 : CANCEL / TIMEOUT_CLOSE / CREATE_FAILED
+    待发货20 --> 待收货30 : SHIP_ALL 全部子单已发货
+    待收货30 --> 已完成40 : CONFIRM_RECEIPT 确认收货
+    已完成40 --> [*]
+    已关闭50 --> [*]
