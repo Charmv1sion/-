@@ -1,0 +1,8 @@
+{
+  "autoSaveInterval": 5,
+  "autoPullInterval": 30,
+  "autoPullOnBoot": true,
+  "differentIntervalCommitAndPush": false,
+  "pullBeforePush": true,
+  "disablePush": false
+}
