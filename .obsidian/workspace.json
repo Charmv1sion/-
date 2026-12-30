@@ -11,10 +11,17 @@
             "id": "b341c5a36b1fd148",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Projects/个人知识库项目.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "个人知识库项目"
             }
           }
         ]
@@ -186,6 +193,8 @@
   },
   "active": "b341c5a36b1fd148",
   "lastOpenFiles": [
+    "Projects/云盘项目需求.md",
+    "Projects/个人知识库项目.md",
     "Areas/Python/大模型部分/13_RAG知识库问答实战.pdf",
     "Areas/Python/基础部分/02_继承与多态进阶.pdf",
     "面经/面试准备.md",
@@ -197,7 +206,6 @@
     "Areas/Python/大模型部分/09_Embedding向量化基础.pdf",
     "Areas/Python/大模型部分/08_Agent进阶中间件机制.pdf",
     "Areas/Python/大模型部分/07_Agent记忆与会话管理.pdf",
-    "Areas/Python/大模型部分/06_Tool工具与create_agent智能体.pdf",
     "Archive/Cloud Chain/云链 B2C · 技术栈说明.md",
     "Areas/Java/java.md",
     "Areas/Java/java(1).md",
@@ -207,7 +215,6 @@
     "Archive/Cloud Chain/状态机/order-status.png",
     "diagrams/order-flow.png.md",
     "diagrams/order-status.png.md",
-    "Projects/云盘项目需求.md",
     "面经/未命名.md",
     "云盘项目需求分析.md",
     "云盘项目需求.md",
