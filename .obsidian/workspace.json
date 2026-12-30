@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "7a8858419a99ea7f",
+        "id": "3b801d9a47414cd6",
         "type": "tabs",
         "children": [
           {
-            "id": "9cec103a9a59eec7",
+            "id": "b341c5a36b1fd148",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -184,12 +184,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9cec103a9a59eec7",
+  "active": "b341c5a36b1fd148",
   "lastOpenFiles": [
+    "Areas/Python/大模型部分/13_RAG知识库问答实战.pdf",
     "Areas/Python/基础部分/02_继承与多态进阶.pdf",
     "面经/面试准备.md",
     "Areas/Python/大模型部分/14_RAG效果调优.pdf",
-    "Areas/Python/大模型部分/13_RAG知识库问答实战.pdf",
     "Areas/Python/大模型部分/12_RAG原理与文档处理管道.pdf",
     "Areas/Python/大模型部分/11_向量检索实战.pdf",
     "Areas/Python/大模型部分/10_Qdrant部署与LangChain集成.pdf",
